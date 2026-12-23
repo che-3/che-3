@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://mattzheng.nyc">
-  <img width="100%" alt="Hi, I'm Matt - AI & Hardware Product Manager" src="https://cdn.jsdelivr.net/gh/che-3/che-3@e304ab4c8637b93cc5160fe0720d8b540cfb18eb/banner.svg" />
+  <img width="100%" alt="Hi, I'm Matt - AI Product Manager" src="https://cdn.jsdelivr.net/gh/che-3/che-3@f600df0b108b8ef62f9e87631e3bd10fe7fdb2e8/banner.svg" />
 </a>
 
 
@@ -12,9 +12,8 @@
 <h2 align="center">👨‍💻 Whoami</h2>
 <p align="center">
   <samp>
-  Hands-on AI Product Manager who ships production AI agents, not just roadmaps.<br>
-  I build agentic workflows, MCP servers, and multi-agent systems, backed by years of<br>
-  standing up 0-to-1 products and platforms for global hardware brands.
+  I build AI agents for work where a wrong answer costs something.<br>
+  Code does the math, the model does the writing, and a person signs off.
   </samp>
 </p>
 
@@ -23,9 +22,12 @@
 <h2 align="center">🛠️ What I build</h2>
 <p align="center">
   <samp>
-  🤖 Production AI agents with deterministic guardrails + human-in-the-loop<br>
-  🧩 MCP servers &amp; multi-agent systems<br>
-  🚀 0-to-1 products &amp; B2B commerce platforms
+  🏥 <b>Healthcare Agent</b><br>
+  Finds high-risk members who are slipping away, drafts the note, waits for a human<br><br>
+  🌏 <b>Translation Agent</b><br>
+  Game localization in 28 languages, with every glossary term locked<br><br>
+  🧾 <b>Reconciliation Agent</b><br>
+  Cut month-end reconciliation across 50+ clients from 2-3 days to 1-2 hours
   </samp>
 </p>
 
